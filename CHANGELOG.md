@@ -9,6 +9,11 @@ Instale por PR, como a 0.13.24. Muda o núcleo (`expx-revisao.mjs` e o contrato 
 
 # Changelog
 
+## 0.14.35 — segunda triagem do conselhos#414
+
+- MergeX (DM-361): na lista `suite_falhas`, ` #` entre aspas é parte do caminho, e o primeiro `]` fora de aspas fecha a lista em fluxo. Com `--staged`, a V2 soma os rastreados não preparados; o `commit-por-task` com `-a`/`--all` lê `git diff HEAD`, inclusive com a opção entre aspas.
+- SprintX (DS-241): o hook recusa texto depois do `]` da lista em fluxo e não usa a lista de ambiente com `EXPX_PLATAFORMA=desconhecida`. Textos: o rc 5 nos fechamentos do rastro deixa a reivindicação aberta, e `suite_falhas` ausente vale `[]`.
+
 ## 0.14.34 — triagem do conselhos#414
 
 - MergeX (DM-359): quando `.expx/falhas-de-ambiente.tsv` está no diff, as entradas novas que absolvem a vermelha aparecem no AVISO (`lista-alterada-na-entrega`). Plataforma desconhecida não absolve. O campo `desde` é registro.
