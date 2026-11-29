@@ -15,10 +15,10 @@ dd021e702181dbbe4e4e4f8617dd3ed04897c791ae5011b6845178821c3b2c43  .claude/hooks/
 003fdf24874f652841b024a7b73bc864f51e54e8620438519b138c93040440c4  .claude/hooks/comum/integracao-da-mensagem.sh
 88601c6791268dd1dd1e3e59f783028c2f173ccc6d90b09255700cd9efd77458  .claude/hooks/comum/sem-segredo.sh
 b1f1f755c78f835c22611896bb5e899c95161899a1b97d2a66a99f87d1d500fe  .claude/hooks/mergex/arquivo-fora-do-plano.sh
-e6a388998f303a7355795a3699ccb37189a7d71fe672ed5f6e8e362a73457538  .claude/hooks/mergex/commit-por-task.sh
+55773760c8ca2e9960cb7689845a18f3ec71304ff035c0ecd3f5d7a89be7e13d  .claude/hooks/mergex/commit-por-task.sh
 32f30bbcabb75672e8f65209510ac32903066dc441a12b5663627b9766453521  .claude/hooks/mergex/git-perigoso.sh
 cf4391809daa95188d5ab539c875b17fe427720b7b727e1d28acc51e108664b0  .claude/hooks/mergex/pr-so-com-portao.sh
-3554c1c7912b6468fddb910be927ffde3b69168f6fcdd595fe75e1834bd09bf0  .claude/hooks/teste.sh
+6209562145cf251d9dccd2689ba2cc89515b10bc3c4979425c440a84f9762cdb  .claude/hooks/teste.sh
 129f882bcb75828d929a9f95f44bcab5c166ad0e89514542fed8629c22a16d0c  .claude/settings.json
 ca8b98b813e483a8ef1f7fd4859d99274dc3673ee0aab2deba954a5875f6807a  .claude/skills/mergex/DECISOES-DA-SKILL.md
 40298995fc23c531f0f6e9f090cd1439841a261e5a056013e05a6af397fcf9df  .claude/skills/mergex/SKILL.md
@@ -31,12 +31,12 @@ d0b219ee94132d44c0c968e1737c6aba044721d0e8a1701ff4f6a920f2ab5a18  .claude/skills
 8a78434435e46c72e7fadf995e1c6299c1776c5659dc03ece97e6d68165210e9  .claude/skills/mergex/assets/ci/mergex-portao.yml
 69ffdc28ccc180b34a5bef2a3cc2252263628f5989589e0f076f3cfbd6af4b95  .claude/skills/mergex/assets/pre-push-gerenciado.sh
 d5af359692ed5da01c566d5cf37b25e221bf66b9fb69a7b154fe454b9876ac2c  .claude/skills/mergex/decisoes/anteriores-ao-p02.md
-94527d8ca2604ee12cf4221ca594f17a1e9c1bb099f763d4dfca65df8e77d7f9  .claude/skills/mergex/decisoes/endurecimento-conselhos-208-210.md
+bd3cb90d99c9bd614588d4967f43386e4c0e556f9b4dc18c0c68579d08ad9bf1  .claude/skills/mergex/decisoes/endurecimento-conselhos-208-210.md
 7e047167485cae65e521815148225f0880c7e0f71c79c7851311937bf5b6a7b1  .claude/skills/mergex/decisoes/revisao-por-task-e-entrega-por-sprint.md
 18cdf17927d72b5aa28be820f17962c2198b53e0222d74fcb2b8c1f2479ec4d9  .claude/skills/mergex/references/00-abertura.md
 6f45e11fb7aa0345a6a283002b415dc9bb8d49f54ce8ff2c8bec7a095534b3d4  .claude/skills/mergex/references/00-schema.md
 7d0665fd26e73ec4ba0c43f3e0a6e08f93b171caa41ac594abda01e5f39ce5fd  .claude/skills/mergex/references/01-commits.md
-7313f5e1f3883d5e96ffab3a40d606fd046fe76177a7a317362e63c389fce12b  .claude/skills/mergex/references/02-prontidao.md
+7d5390b95eaa0a4f3d79def8ea61ce0d5582e59a860684ca658588257a684093  .claude/skills/mergex/references/02-prontidao.md
 4788b5fc055c7de3dcbe38e9389a03d4896770022105a43beb5a5791e88a9d04  .claude/skills/mergex/references/03-atencao-humana.md
 a94b31740f95d8920228d53848040ea8c01e4e5db85a748170b960a950abe2a6  .claude/skills/mergex/references/04-descricao-pr.md
 6b4c7a851695e5ac0db7abb6440c55657ee29be3451bf8c05308d6a2ae6a3bcb  .claude/skills/mergex/references/05-pacote-qa.md
@@ -70,7 +70,7 @@ ae518eb48844e291c6a8ddbf6a76b05736df28b9b097f8450ccc7a22821ceb08  .claude/skills
 f36a7b10dce4a3911b36bf4498497aa8dc5431169560b8b7950221b0f7604937  .claude/skills/mergex/scripts/portao-push.sh
 f6718bdec09cd2b00bca762a8be25d3285d8fa05feb96868c4090ed4991b1340  .claude/skills/mergex/scripts/portao-regras.sh
 420a8b413ea3bfa770e9933d86a5abf5f1d53266f5402993f849417deb002d9e  .claude/skills/mergex/scripts/portao-v12.sh
-6d59e09df2abfc20fb69f794b6d2949250b18b7e18811e2436a0ee659f73b473  .claude/skills/mergex/scripts/portao-v2.sh
+6dc00621ffd170405a62e8487e8013c783473002ca38e1c913d584a7c1440e5c  .claude/skills/mergex/scripts/portao-v2.sh
 46c74f3dcf5361a36703db673b2b0a17ffb5ba2aa27f2727ab84ab9b563cefc2  .claude/skills/mergex/scripts/portao-v9.sh
 082a40a891d33b154db37a8b0269f6ae53f309430925794bc352d759ec5f82d3  .claude/skills/mergex/scripts/predecessores-sprintx.sh
 a26d61447b4911f80741d9f7727c1a2fbdbb61dac694f7863df1e9b46f437a77  .claude/skills/mergex/scripts/prova-de-commit.sh
