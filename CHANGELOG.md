@@ -9,6 +9,11 @@ Instale por PR, como a 0.13.24. Muda o núcleo (`expx-revisao.mjs` e o contrato 
 
 # Changelog
 
+## 0.14.36 — opções globais no commit-por-task e sucessor da sprint sem PR
+
+- MergeX (DM-362): o `commit-por-task` reconhece `git -C <dir>`, `git -c k=v`, `--git-dir`, `--work-tree` e as demais opções globais com valor antes de `commit`, inclusive entre aspas. A raiz checada é a do diretório efetivo do `-C`; `~` entre aspas é nome literal.
+- SprintX (DS-242): sprint sem PR cuja correção depende de trabalho novo fica fechada sem PR. O sucessor nasce da base padrão do projeto, absorve as tasks não entregues mais a correção e não se empilha sobre a predecessora que não pode ser mesclada.
+
 ## 0.14.35 — segunda triagem do conselhos#414
 
 - MergeX (DM-361): na lista `suite_falhas`, ` #` entre aspas é parte do caminho, e o primeiro `]` fora de aspas fecha a lista em fluxo. Com `--staged`, a V2 soma os rastreados não preparados; o `commit-por-task` com `-a`/`--all` lê `git diff HEAD`, inclusive com a opção entre aspas.

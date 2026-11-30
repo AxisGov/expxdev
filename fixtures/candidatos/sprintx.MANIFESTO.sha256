@@ -22,7 +22,7 @@ fd6c820d88c191feaf72a5a61658ddcc8d59a064832e148c02d915803267dba6  .claude/hooks/
 5b7212d3ebbac49f35cb6f8d64233f4ad0595cecb012cdf4a53fb24f5a28b60f  .claude/hooks/sprintx/task-so-fecha-verde.sh
 bcfa893cc51469422e748f63b3aaeb19a5c096c51c400a86c1b8c60e55af2d5b  .claude/hooks/sprintx/tdd-teste-antes.sh
 c79f5061a97281b6b82f4593df8aded01adb631e356dae9d1594c5c0c6fd5da1  .claude/hooks/testes/agente-real-rastro.sh
-6e9593a1d64ca5878712a069b4b47443d67b2ac3ec001a95c7d8358ccc39edc4  .claude/hooks/testes/bancada-autorizacao-f6.sh
+4ca4bc4a5f880e836e865e6956b45acdb02d621c514e32e5876b9d27c6c44c01  .claude/hooks/testes/bancada-autorizacao-f6.sh
 9675711736ebae34584c407d2ab781a015e1779f5a0feb05be2598090c15845b  .claude/hooks/testes/bancada-base-encadeada.sh
 7032431fee83329560c4a9315730284f9af351e8f80bcd40b4053ab2a8270b31  .claude/hooks/testes/bancada-bloqueio-replanejamento.sh
 1a8b6eb9d3fd8d0b9f35b285a448d5a4356cc5eda4702751b3dbb9cec5b3c9d6  .claude/hooks/testes/bancada-desvio-estimativa.sh
@@ -42,8 +42,8 @@ e25d1108fc9440f1f899a886355d164128fe9077750ea2f97ccf6044128e00d5  .claude/hooks/
 d9370952ede36c379751835d4a711550bd37b95c16f127d841883a49e962d2a5  .claude/hooks/testes/fonte.sh
 00dc2c2d5319710f73f5f54616c5b652aa3f99879f8c75444c8002abeeb13483  .claude/hooks/testes/transcrito-agente.sh
 0354c304ed52b1d41becc8df83b36f4a3bf0b3543316bf0e569347ca719fe43d  .claude/settings.json
-38483bc1a775aeec8cc0522dbe95b6f7cfe22d9b2bb4375d11904ca974c44f86  .claude/skills/sprintx/DECISOES-DA-SKILL.md
-6831c3590f91c31d596e8872a958bceb03e7c8d8f3be19a1e297bd8672b99a62  .claude/skills/sprintx/SKILL.md
+28e603dbfbb03ef117780a45d79d3251ec68712c4005b423524645b77de191bd  .claude/skills/sprintx/DECISOES-DA-SKILL.md
+23ca2c997ed71f1243071b294a33ad04f1a9859f312a517b15a2dc3307e73834  .claude/skills/sprintx/SKILL.md
 296b12dd80970ea12c8ac42de6de82a7f34b98e257587d139c8db8d7a4041343  .claude/skills/sprintx/assets/TEMPLATE-BLOQUEIOS.md
 87e9ed363f1a083e60fc37d2c48cb3315513a3a47950858dd445d8d5bc780de3  .claude/skills/sprintx/assets/TEMPLATE-DECISOES.md
 62f7de8bff030a0e44eecfb373eda0d83e937582ae19db6e71c45e0173d1c5d6  .claude/skills/sprintx/assets/TEMPLATE-ESTIMATIVA.md
@@ -65,7 +65,7 @@ a4102c98bdd79bd6adb347ae31550e2c3f159a116dfe877650d19953fb6833e0  .claude/skills
 ea4f7911c1c4fdd412313c64566275b80b00f39d97e10ee69efd7c86cdd77642  .claude/skills/sprintx/references/03-plano.md
 81fc160be05bde218ab4e187eba2f84f9c565ff4de1126749ac041bd4ea1ca2e  .claude/skills/sprintx/references/04-orquestrador.md
 dee6609e9cb22c467a775a6a94372e4f3c9ff7ab968ff4d1d4332d195e744f5b  .claude/skills/sprintx/references/05-auditoria.md
-6fc0a9a3a20cc17f2c951213d0eb39c0c6aab9e849148a2248780f6971a864f8  .claude/skills/sprintx/references/06-execucao.md
+f1d0df43af88b473ada925fc0522e85e396500693253c30812a9442e41ad9140  .claude/skills/sprintx/references/06-execucao.md
 7470ee3c03e137f825555b7f57f79aa529b54e0ecd5663b0bf9d095752fb90cf  .claude/skills/sprintx/references/07-estimativa.md
 47bcc40a2c04304bf0a4754bd7e3bafed6b0eab5f1ae1763ffda6f4cbf9d8855  .claude/skills/sprintx/references/08-rastro.md
 c4267a0df409dfc4f06c668640c7e135cdf7237ebbea0c8d88278ac792ec9129  .claude/skills/sprintx/references/09-diagrama.md
