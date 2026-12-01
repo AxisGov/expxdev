@@ -15,10 +15,10 @@ dd021e702181dbbe4e4e4f8617dd3ed04897c791ae5011b6845178821c3b2c43  .claude/hooks/
 003fdf24874f652841b024a7b73bc864f51e54e8620438519b138c93040440c4  .claude/hooks/comum/integracao-da-mensagem.sh
 88601c6791268dd1dd1e3e59f783028c2f173ccc6d90b09255700cd9efd77458  .claude/hooks/comum/sem-segredo.sh
 b1f1f755c78f835c22611896bb5e899c95161899a1b97d2a66a99f87d1d500fe  .claude/hooks/mergex/arquivo-fora-do-plano.sh
-55773760c8ca2e9960cb7689845a18f3ec71304ff035c0ecd3f5d7a89be7e13d  .claude/hooks/mergex/commit-por-task.sh
+413377a1d189371480cde49a6fe7b857aa04e76fb149ff00e2f43a9e97993ba0  .claude/hooks/mergex/commit-por-task.sh
 32f30bbcabb75672e8f65209510ac32903066dc441a12b5663627b9766453521  .claude/hooks/mergex/git-perigoso.sh
 cf4391809daa95188d5ab539c875b17fe427720b7b727e1d28acc51e108664b0  .claude/hooks/mergex/pr-so-com-portao.sh
-6209562145cf251d9dccd2689ba2cc89515b10bc3c4979425c440a84f9762cdb  .claude/hooks/teste.sh
+65eb38d0ecf8c33c3bf0124825ba167fe5225e1dead3e4be83645e9fc21683a7  .claude/hooks/teste.sh
 129f882bcb75828d929a9f95f44bcab5c166ad0e89514542fed8629c22a16d0c  .claude/settings.json
 ca8b98b813e483a8ef1f7fd4859d99274dc3673ee0aab2deba954a5875f6807a  .claude/skills/mergex/DECISOES-DA-SKILL.md
 40298995fc23c531f0f6e9f090cd1439841a261e5a056013e05a6af397fcf9df  .claude/skills/mergex/SKILL.md
@@ -31,7 +31,7 @@ d0b219ee94132d44c0c968e1737c6aba044721d0e8a1701ff4f6a920f2ab5a18  .claude/skills
 8a78434435e46c72e7fadf995e1c6299c1776c5659dc03ece97e6d68165210e9  .claude/skills/mergex/assets/ci/mergex-portao.yml
 69ffdc28ccc180b34a5bef2a3cc2252263628f5989589e0f076f3cfbd6af4b95  .claude/skills/mergex/assets/pre-push-gerenciado.sh
 d5af359692ed5da01c566d5cf37b25e221bf66b9fb69a7b154fe454b9876ac2c  .claude/skills/mergex/decisoes/anteriores-ao-p02.md
-bd3cb90d99c9bd614588d4967f43386e4c0e556f9b4dc18c0c68579d08ad9bf1  .claude/skills/mergex/decisoes/endurecimento-conselhos-208-210.md
+615630382c9ba10a5a104de5e4cfd34c00a0885daa5c80ac0e62802ec20fefc7  .claude/skills/mergex/decisoes/endurecimento-conselhos-208-210.md
 7e047167485cae65e521815148225f0880c7e0f71c79c7851311937bf5b6a7b1  .claude/skills/mergex/decisoes/revisao-por-task-e-entrega-por-sprint.md
 18cdf17927d72b5aa28be820f17962c2198b53e0222d74fcb2b8c1f2479ec4d9  .claude/skills/mergex/references/00-abertura.md
 6f45e11fb7aa0345a6a283002b415dc9bb8d49f54ce8ff2c8bec7a095534b3d4  .claude/skills/mergex/references/00-schema.md
