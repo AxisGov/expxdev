@@ -5,11 +5,11 @@ import type { ManifestoDeComandos } from "./comandos-legados.js";
 export const MANIFESTO_DE_COMANDOS: ManifestoDeComandos = {
   versao: 1,
   fontes: [
-    { skill: "sprintx", commit: "d81bbbcb8e7ab984226bf8619f027f96323e9f2c", papel: "certificado" },
+    { skill: "sprintx", commit: "71badd3e025ded2bc23cfbadbb58d63e69f030a2", papel: "certificado" },
     { skill: "runx", commit: "bee0af84ddce5c3183812038b861643cf3948b4b", papel: "certificado" },
     { skill: "legadox", commit: "a6a4629c47dc0fdfab75de0f6246ce6609088970", papel: "certificado" },
     { skill: "stackx", commit: "03ff770d7bc257cf2271ff08e77904e351e80d5a", papel: "certificado" },
-    { skill: "mergex", commit: "c098328183c396a2b9c8f39b18f2c599081e6965", papel: "certificado" },
+    { skill: "mergex", commit: "9f056da1463fc5774006e38e3bee5c7d9785b542", papel: "certificado" },
     { skill: "memox", commit: "db64a04ff3c9bd7f7c1b8e0685c3a5ece4773f1d", papel: "certificado" },
     { skill: "prodx", commit: "06ce57a42db8eaae3f98ea60fc3895f1536383c5", papel: "certificado" },
     { skill: "buildx", commit: "235cf01a6a364c03314cf7dade31ee5cd629b1da", papel: "certificado" },

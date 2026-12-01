@@ -22,8 +22,8 @@ export const BINARIO = join(RAIZ_DO_REPO, "dist", "cli", "expx-bin.js");
  * dele: cada snapshot é o commit, byte a byte.
  */
 export const CANDIDATOS = {
-  sprintx: { pasta: "SprintX", sha: "d81bbbcb8e7ab984226bf8619f027f96323e9f2c" },
-  mergex: { pasta: "MergeX", sha: "c098328183c396a2b9c8f39b18f2c599081e6965" },
+  sprintx: { pasta: "SprintX", sha: "71badd3e025ded2bc23cfbadbb58d63e69f030a2" },
+  mergex: { pasta: "MergeX", sha: "9f056da1463fc5774006e38e3bee5c7d9785b542" },
 } as const;
 
 export type NomeCandidato = keyof typeof CANDIDATOS;
