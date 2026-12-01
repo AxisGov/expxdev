@@ -266,7 +266,7 @@ describe("P0.2 — init real de SprintX + MergeX", () => {
   it("funcional: 8 — o catálogo de método da MergeX está instalado pelo mecanismo normal", () => {
     const rel = ".claude/skills/mergex/scripts/catalogo-de-metodo.sh";
     expect(CANDIDATOS.sprintx.sha).toBe("d81bbbcb8e7ab984226bf8619f027f96323e9f2c");
-    expect(CANDIDATOS.mergex.sha).toBe("3981cdf8d9fa438571aa67ee0bb004653476aab4");
+    expect(CANDIDATOS.mergex.sha).toBe("c098328183c396a2b9c8f39b18f2c599081e6965");
     expect(sha256(join(A, rel))).toBe(sha256(join(snapshot("mergex"), rel)));
     expect(readFileSync(join(A, rel), "utf8")).toContain("PREFLIGHT.md");
   });

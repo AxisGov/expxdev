@@ -31,7 +31,7 @@ d0b219ee94132d44c0c968e1737c6aba044721d0e8a1701ff4f6a920f2ab5a18  .claude/skills
 8a78434435e46c72e7fadf995e1c6299c1776c5659dc03ece97e6d68165210e9  .claude/skills/mergex/assets/ci/mergex-portao.yml
 69ffdc28ccc180b34a5bef2a3cc2252263628f5989589e0f076f3cfbd6af4b95  .claude/skills/mergex/assets/pre-push-gerenciado.sh
 d5af359692ed5da01c566d5cf37b25e221bf66b9fb69a7b154fe454b9876ac2c  .claude/skills/mergex/decisoes/anteriores-ao-p02.md
-615630382c9ba10a5a104de5e4cfd34c00a0885daa5c80ac0e62802ec20fefc7  .claude/skills/mergex/decisoes/endurecimento-conselhos-208-210.md
+addb848944d97290b9196e0d18cf354d16fda0ef6e5f278a44b5031b1fef233e  .claude/skills/mergex/decisoes/endurecimento-conselhos-208-210.md
 7e047167485cae65e521815148225f0880c7e0f71c79c7851311937bf5b6a7b1  .claude/skills/mergex/decisoes/revisao-por-task-e-entrega-por-sprint.md
 18cdf17927d72b5aa28be820f17962c2198b53e0222d74fcb2b8c1f2479ec4d9  .claude/skills/mergex/references/00-abertura.md
 6f45e11fb7aa0345a6a283002b415dc9bb8d49f54ce8ff2c8bec7a095534b3d4  .claude/skills/mergex/references/00-schema.md
@@ -67,7 +67,7 @@ fb56232de4a744efd25b4dec50c1f92536c98f8087458d4907d5586d1a1c8c32  .claude/skills
 8e66db687f9df4dbea03d6ced8087d5423a9457e779f42e909b82316c5e8a3f3  .claude/skills/mergex/scripts/ownership-da-task.sh
 b343ddc4d8e66b37f20351a27fb0075e6bd314b1545db08fd6a9fbd4468b88f6  .claude/skills/mergex/scripts/persistir-metodo.sh
 ae518eb48844e291c6a8ddbf6a76b05736df28b9b097f8450ccc7a22821ceb08  .claude/skills/mergex/scripts/portao-ci.sh
-f36a7b10dce4a3911b36bf4498497aa8dc5431169560b8b7950221b0f7604937  .claude/skills/mergex/scripts/portao-push.sh
+4074d9c0d3614dcc2005e4532cf12592d38097976481a2fde03f953d947fcf8e  .claude/skills/mergex/scripts/portao-push.sh
 f6718bdec09cd2b00bca762a8be25d3285d8fa05feb96868c4090ed4991b1340  .claude/skills/mergex/scripts/portao-regras.sh
 420a8b413ea3bfa770e9933d86a5abf5f1d53266f5402993f849417deb002d9e  .claude/skills/mergex/scripts/portao-v12.sh
 6dc00621ffd170405a62e8487e8013c783473002ca38e1c913d584a7c1440e5c  .claude/skills/mergex/scripts/portao-v2.sh

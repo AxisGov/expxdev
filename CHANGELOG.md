@@ -9,6 +9,10 @@ Instale por PR, como a 0.13.24. Muda o núcleo (`expx-revisao.mjs` e o contrato 
 
 # Changelog
 
+## 0.14.37 — pre-push sem falso positivo no merge de integração
+
+- MergeX (DM-363): o pre-push varre o merge só pelas linhas novas em relação a todos os pais (diff combinado). O conteúdo que a feature só trouxe da main publicada não volta como novo; a resolução com linha nova continua barrando. A SprintX segue em d81bbbc.
+
 ## 0.14.36 — opções globais no commit-por-task e sucessor da sprint sem PR
 
 - MergeX (DM-362): o `commit-por-task` reconhece `git -C <dir>`, `git -c k=v`, `--git-dir`, `--work-tree` e as demais opções globais com valor antes de `commit`, inclusive entre aspas. A raiz checada é a do diretório efetivo do `-C`; `~` entre aspas é nome literal.
