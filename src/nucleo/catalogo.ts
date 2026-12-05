@@ -67,7 +67,7 @@ export const CATALOGO: readonly Skill[] = [
     nome: "mergex",
     repositorio: "https://github.com/AxisGov/mergex",
     origensLegadas: ["https://github.com/bittencourtthulio/mergex"],
-    certificado: "9f056da1463fc5774006e38e3bee5c7d9785b542",
+    certificado: "1bf0e6e9d90706a09ee463056f2c691d53cb5c6e",
     papel: "versionamento, entrega e revisao de pull requests",
     camada: false,
   },
