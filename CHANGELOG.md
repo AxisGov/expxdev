@@ -9,6 +9,10 @@ Instale por PR, como a 0.13.24. Muda o núcleo (`expx-revisao.mjs` e o contrato 
 
 # Changelog
 
+## 0.14.39 — V9 na sprint 01 reconciliada
+
+- MergeX (DM-364, refina DM-330 e DM-266): na entrega por sprint sem PR de planejamento, com a sprint 01 aberta e a main reconciliada antes de qualquer PR fechado, a V9 deixa de sair `v9_sem_prova`. A cadeia de reconciliação prova a base e não há sprint anterior a descontar. Com PR da 01 fechado sem merge, item de planejamento ou sprint 02 ou mais, a recusa continua.
+
 ## 0.14.38 — achados do conselhos#445
 
 - MergeX (DM-362, refinada): o `commit-por-task` resolve a raiz e o índice pelo próprio Git com as opções `-C`, `--git-dir` e `--work-tree` do comando. Com diretório Git externo, a branch e a entrega também se leem por ele.

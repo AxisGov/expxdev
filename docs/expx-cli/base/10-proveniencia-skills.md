@@ -18,7 +18,7 @@ Commits certificados (confirmados na organização AxisGov em 2026-11-16; a troc
 | `AxisGov/runx` | `bee0af84ddce5c3183812038b861643cf3948b4b` |
 | `AxisGov/legadox` | `a6a4629c47dc0fdfab75de0f6246ce6609088970` |
 | `AxisGov/stackx` | `03ff770d7bc257cf2271ff08e77904e351e80d5a` |
-| `AxisGov/mergex` | `9f056da1463fc5774006e38e3bee5c7d9785b542` |
+| `AxisGov/mergex` | `1bf0e6e9d90706a09ee463056f2c691d53cb5c6e` |
 | `AxisGov/sprintx` | `71badd3e025ded2bc23cfbadbb58d63e69f030a2` |
 | `AxisGov/MemoX` | `db64a04ff3c9bd7f7c1b8e0685c3a5ece4773f1d` |
 | `AxisGov/prodx` | `06ce57a42db8eaae3f98ea60fc3895f1536383c5` |

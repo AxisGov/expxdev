@@ -23,7 +23,7 @@ export const BINARIO = join(RAIZ_DO_REPO, "dist", "cli", "expx-bin.js");
  */
 export const CANDIDATOS = {
   sprintx: { pasta: "SprintX", sha: "71badd3e025ded2bc23cfbadbb58d63e69f030a2" },
-  mergex: { pasta: "MergeX", sha: "9f056da1463fc5774006e38e3bee5c7d9785b542" },
+  mergex: { pasta: "MergeX", sha: "1bf0e6e9d90706a09ee463056f2c691d53cb5c6e" },
 } as const;
 
 export type NomeCandidato = keyof typeof CANDIDATOS;
